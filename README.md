@@ -59,21 +59,21 @@ Models, textures and config entries:
 - [x] Grenadier
 - [ ] Medic
 - [ ] Combat Engineer
-- [ ] Team Leader
-- [ ] Squad Leader
-- [ ] AT Soldier
+- [x] Team Leader
+- [x] Squad Leader
+- [x] AT Soldier
 - [x] Marksman
 - [x] Sniper
-- [ ] Crewman
+- [x] Crewman
 
 #### Special Operations Forces
 
 Models, textures and config entries:
 
 - [x] Operator
-- [ ] Marksman
-- [ ] Sniper
-- [ ] Demolitions Specialist
+- [x] Marksman
+- [x] Sniper
+- [x] Demolitions Specialist
 
 ### Core Extensions
 

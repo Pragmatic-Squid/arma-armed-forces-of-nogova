@@ -1,12 +1,8 @@
 #include "defines.hpp"
 
-// ---------------------------------------------------------------------------
-// CfgPatches
-// ---------------------------------------------------------------------------
-
 class CfgPatches
 {
-    class AFN_Characters
+    class AFN_Infantry
     {
         units[] = {
             "AFN_TDF_Rifleman",
@@ -31,10 +27,8 @@ class CfgPatches
             "AFN_LF_Marksman",
             "AFN_LF_Crewman",
             "AFN_SOF_Operator",
-            "AFN_SOF_Operator_M4A1SD",
+			"AFN_SOF_Operator_M4A1SD",
 			"AFN_SOF_DemolitionsSpecialist",
-            "AFN_SOF_TeamLeader",
-            "AFN_SOF_SquadLeader",
             "AFN_SOF_Sniper",
             "AFN_SOF_Marksman",
         };
@@ -49,10 +43,6 @@ class CfgPatches
     };
 };
 
-// ---------------------------------------------------------------------------
-// Faction
-// ---------------------------------------------------------------------------
-
 class CfgFactionClasses
 {
     class AFN {
@@ -60,10 +50,6 @@ class CfgFactionClasses
         side = West;
     };
 };
-
-// ---------------------------------------------------------------------------
-// Editor vehicle classes
-// ---------------------------------------------------------------------------
 
 class CfgVehicleClasses
 {
@@ -80,12 +66,7 @@ class CfgVehicleClasses
     };
 };
 
-// ---------------------------------------------------------------------------
-// Units
-// ---------------------------------------------------------------------------
-
-class CfgVehicles
-{
+class CfgVehicles {
     class SoldierWB;
 
     class AFN_SoldierBase : SoldierWB {

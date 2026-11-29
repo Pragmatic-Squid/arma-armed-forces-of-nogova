@@ -40,7 +40,7 @@
 	"30Rnd_545x39_AK", \
 	"30Rnd_545x39_AK"
 	
-#define STANAG_MAGAZINES_6 \
+#define STANAG_30RND_MAGAZINES_6 \
 	"30Rnd_556x45_Stanag", \
 	"30Rnd_556x45_Stanag", \
 	"30Rnd_556x45_Stanag", \
@@ -48,7 +48,7 @@
 	"30Rnd_556x45_Stanag", \
 	"30Rnd_556x45_Stanag"
 	
-#define STANAG_MAGAZINES_6 \
+#define STANAG_20RND_MAGAZINES_6 \
 	"20Rnd_556x45_Stanag", \
 	"20Rnd_556x45_Stanag", \
 	"20Rnd_556x45_Stanag", \

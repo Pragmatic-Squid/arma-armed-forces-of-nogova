@@ -508,6 +508,7 @@ class CfgVehicles {
         displayName = "AFN LF Medic";
         nameSound = "medic2";
 
+		model = "\afn_infantry\afn_lf_medic.p3d";
         picture = "\Ca\characters\data\Ico\i_Med_CA.paa";
         Icon = "\Ca\characters\data\map_ico\i_medyk_CA.paa";
 
@@ -831,8 +832,7 @@ class CfgVehicles {
         };
     };
 
-    class AFN_SOF_Marksman : AFN_SOF_Operator
-    {
+    class AFN_SOF_Marksman : AFN_SOF_Operator {
         displayName = "AFN SOF Marksman";
 
         weapons[] = {
@@ -860,6 +860,48 @@ class CfgVehicles {
 
         respawnMagazines[] = {
             STANAG_20RND_MAGAZINES_6,
+            MAKAROV_SD_MAGAZINES_4,
+            DEFAULT_GRENADES,
+			"Laserbatteries"
+        };
+    };
+	
+	class AFN_SOF_Sniper : AFN_SOF_Operator {
+        displayName = "AFN SOF Sniper";
+
+        weapons[] = {
+            "M24",
+            "MakarovSD",
+            "NVGoggles",
+			"LaserDesignator",
+            DefaultEquip
+        };
+
+        magazines[] = {
+            "5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+            MAKAROV_SD_MAGAZINES_4,
+            DEFAULT_GRENADES,
+			"Laserbatteries"
+        };
+
+        respawnWeapons[] = {
+            "M4SPR",
+            "MakarovSD",
+            "NVGoggles",
+			"LaserDesignator",
+            DefaultEquip
+        };
+
+        respawnMagazines[] = {
+            "5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
+			"5Rnd_762x51_M24",
             MAKAROV_SD_MAGAZINES_4,
             DEFAULT_GRENADES,
 			"Laserbatteries"

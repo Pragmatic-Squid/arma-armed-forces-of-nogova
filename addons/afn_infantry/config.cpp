@@ -465,20 +465,13 @@ class CfgVehicles {
         };
     };
 
-    class AFN_LF_CombatEngineer : AFN_LF_Rifleman
-    {
-		// TODO
-		scope = 0;
-        displayName = "AFN LF Combat Engineer";
-    };
-
     class AFN_LF_Grenadier : AFN_LF_Rifleman {
         displayName = "AFN LF Grenadier";
         nameSound = "grenadier";
 
         model = "\afn_infantry\afn_lf_grenadier.p3d";
 
-        cost=60000;
+        cost = 60000;
         accuracy = 1000; // never recognized
 
         weapons[] = {
@@ -587,6 +580,40 @@ class CfgVehicles {
         };
     };
 
+class AFN_LF_CombatEngineer : AFN_LF_AntiTank
+    {
+		// TODO: create model
+        displayName = "AFN LF Combat Engineer";
+		
+		weapons[] = {
+			"AK74",
+            DefaultEquip
+		};
+		
+		magazines[] = {
+            AK_MAGAZINES_6,
+			"Mine",
+			"Mine",
+			"PipeBomb",
+			"PipeBomb",
+            DEFAULT_GRENADES
+        };
+		
+		respawnWeapons[] = {
+			"AK74",
+            DefaultEquip
+		};
+		
+		respawnMagazines[] = {
+            AK_MAGAZINES_6,
+			"Mine",
+			"Mine",
+			"PipeBomb",
+			"PipeBomb",
+            DEFAULT_GRENADES
+        };
+    };
+	
     class AFN_LF_TeamLeader : AFN_LF_Rifleman {
         displayName = "AFN LF Team Leader";
 

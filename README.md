@@ -57,8 +57,8 @@ Models, textures and config entries:
 - [x] Rifleman
 - [x] Automatic Rifleman
 - [x] Grenadier
-- [ ] Medic
-- [ ] Combat Engineer
+- [x] Medic
+- [x] Combat Engineer
 - [x] Team Leader
 - [x] Squad Leader
 - [x] AT Soldier

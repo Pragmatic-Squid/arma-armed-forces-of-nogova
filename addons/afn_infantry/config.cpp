@@ -9,7 +9,7 @@ class CfgPatches
             "AFN_TDF_Medic",
             "AFN_TDF_Grenadier",
             "AFN_TDF_AutomaticRifleman",
-            "AFN_TDF_AntiTank",
+            "AFN_TDF_AT_Soldier",
             "AFN_TDF_TeamLeader",
             "AFN_TDF_SquadLeader",
             "AFN_TDF_Crewman",
@@ -20,7 +20,7 @@ class CfgPatches
             "AFN_LF_Grenadier",
             "AFN_LF_Medic",
             "AFN_LF_AutomaticRifleman",
-            "AFN_LF_AntiTank",
+            "AFN_LF_AT_Soldier",
             "AFN_LF_TeamLeader",
             "AFN_LF_SquadLeader",
             "AFN_LF_Sniper",
@@ -227,7 +227,7 @@ class CfgVehicles {
         };
     };
 
-    class AFN_TDF_AntiTank: AFN_TDF_Rifleman
+    class AFN_TDF_AT_Soldier: AFN_TDF_Rifleman
     {
         displayName = "AFN TDF AT Soldier";
         nameSound = "missileSoldier";
@@ -543,7 +543,7 @@ class CfgVehicles {
         };
     };
 
-    class AFN_LF_AntiTank: AFN_LF_Rifleman
+    class AFN_LF_AT_Soldier: AFN_LF_Rifleman
     {
         displayName = "AFN LF AT Soldier";
         nameSound = "missileSoldier";
@@ -580,7 +580,7 @@ class CfgVehicles {
         };
     };
 
-class AFN_LF_CombatEngineer : AFN_LF_AntiTank
+class AFN_LF_CombatEngineer : AFN_LF_AT_Soldier
     {
 		// TODO: create model
         displayName = "AFN LF Combat Engineer";
@@ -710,7 +710,7 @@ class AFN_LF_CombatEngineer : AFN_LF_AntiTank
         };
 
         magazines[] = {
-            STANAG_MAGAZINES_6,
+            STANAG_30RND_MAGAZINES_6,
             MAKAROV_SD_MAGAZINES_4,
             DEFAULT_GRENADES
         };
@@ -723,7 +723,7 @@ class AFN_LF_CombatEngineer : AFN_LF_AntiTank
         };
 
         respawnMagazines[] = {
-            STANAG_MAGAZINES_6,
+            STANAG_30RND_MAGAZINES_6,
             MAKAROV_SD_MAGAZINES_4,
             DEFAULT_GRENADES
         };
@@ -905,18 +905,18 @@ class AFN_LF_CombatEngineer : AFN_LF_AntiTank
         };
 
         magazines[] = {
-            "5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
             MAKAROV_SD_MAGAZINES_4,
             DEFAULT_GRENADES,
 			"Laserbatteries"
         };
 
         respawnWeapons[] = {
-            "M4SPR",
+            "M24",
             "MakarovSD",
             "NVGoggles",
 			"LaserDesignator",
@@ -924,11 +924,11 @@ class AFN_LF_CombatEngineer : AFN_LF_AntiTank
         };
 
         respawnMagazines[] = {
-            "5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
-			"5Rnd_762x51_M24",
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
+            M24_MAGAZINES_6,
             MAKAROV_SD_MAGAZINES_4,
             DEFAULT_GRENADES,
 			"Laserbatteries"
@@ -970,7 +970,7 @@ class CfgGroups {
 
                 class Unit3 {
                     side = 1;
-                    vehicle = "AFN_TDF_AntiTank";
+                    vehicle = "AFN_TDF_AT_Soldier";
                     rank = "PRIVATE";
                     position[] = {15, -15, 0};
                 };
@@ -1029,7 +1029,7 @@ class CfgGroups {
 
                 class Unit3 {
                     side = 1;
-                    vehicle = "AFN_LF_AntiTank";
+                    vehicle = "AFN_LF_AT_Soldier";
                     rank = "PRIVATE";
                     position[] = {15, -15, 0};
                 };

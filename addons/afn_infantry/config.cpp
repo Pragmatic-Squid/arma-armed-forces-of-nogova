@@ -61,8 +61,8 @@ class CfgVehicleClasses
         displayName = "AFN Land Forces";
     };
 
-    class AFN_SpecialOperationForces {
-        displayName = "AFN Special Operation Forces";
+    class AFN_SpecialOperationsForces {
+        displayName = "AFN Special Operations Forces";
     };
 };
 
@@ -770,7 +770,7 @@ class AFN_LF_CombatEngineer : AFN_LF_AntiTank
 
     class AFN_SOF_Operator : AFN_SoldierBase {
         scope = public;
-        vehicleClass = "AFN_SpecialOperationForces";
+        vehicleClass = "AFN_SpecialOperationsForces";
         displayName = "AFN SOF Operator (M4A1 Aimpoint)";
 		nameSound = "blackOp";
 

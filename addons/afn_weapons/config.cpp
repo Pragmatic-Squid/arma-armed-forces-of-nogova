@@ -14,6 +14,10 @@ class CfgWeapons {
 	
 	class afn_beryl_cwl : vil_beryl_cwl {
 		model = "\afn_weapons\vil_beryl_cwl.p3d";
+		distanceZoomMin=100;
+		distanceZoomMax=100;
+		opticsZoomMin=0.074;
+		opticsZoomMax=0.074;
 	};
 	
 	class afn_beryl_eo : vil_beryl_eo {

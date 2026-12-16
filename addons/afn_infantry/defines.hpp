@@ -40,6 +40,14 @@
 	"30Rnd_545x39_AK", \
 	"30Rnd_545x39_AK"
 	
+#define BERYL_MAGAZINES_6 \
+	"vil_30Rnd_556x45_ber", \
+	"vil_30Rnd_556x45_ber", \
+	"vil_30Rnd_556x45_ber", \
+	"vil_30Rnd_556x45_ber", \
+	"vil_30Rnd_556x45_ber", \
+	"vil_30Rnd_556x45_ber"
+	
 #define STANAG_30RND_MAGAZINES_6 \
 	"30Rnd_556x45_Stanag", \
 	"30Rnd_556x45_Stanag", \

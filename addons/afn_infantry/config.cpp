@@ -64,10 +64,6 @@ class CfgVehicleClasses
     class AFN_SpecialOperationsForces {
         displayName = "AFN Special Operations Forces";
     };
-	
-	class Vilas_test {
-		displayName = "Vilas Test";
-	};
 };
 
 class CfgVehicles {
@@ -938,27 +934,6 @@ class AFN_LF_CombatEngineer : AFN_LF_AT_Soldier
 			"Laserbatteries"
         };
     };
-	
-	// -----------------------------------------------------------------------
-    // Vilas Test
-    // -----------------------------------------------------------------------
-	
-	class vilas_rifleman : AFN_LF_Rifleman {
-		displayName = "Vilas Rifleman";
-		vehicleClass = "Vilas_test";
-		
-		weapons[] = {
-			"VIL_beryl_eo",
-			DefaultEquip
-		};
-		
-		magazines[] = {
-			"VIL_30Rnd_556x45_ber",
-			"VIL_30Rnd_556x45_ber",
-			"VIL_30Rnd_556x45_ber"
-		};
-	};
-		
 };
 
 class CfgGroups {
